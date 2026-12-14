@@ -1,6 +1,6 @@
 cask "pkbrain" do
-  version "2026.12.33"
-  sha256 "ec7ec54047644b509eeb7e75fda05d63f4378504d467be888d958d9e93c8d902"
+  version "2026.12.34"
+  sha256 "9c9ec6a7a9e97eb144be91adda92c08706770a3f984af90ba19d8a8184799663"
 
   url "https://github.com/mondary/PKbrain/releases/download/v#{version}/PKbrain-#{version}.dmg"
   name "PKbrain"
